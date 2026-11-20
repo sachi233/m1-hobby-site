@@ -1,0 +1,217 @@
+/* ===== Reset & Base ===== */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+
+    body {
+        font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+        color: #2d2d2d;
+        background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%);
+        min-height: 100vh;
+        line-height: 1.7;
+        word-break: break-word;
+        overflow-wrap: break-word;
+    }
+
+
+        /* ===== Hero ===== */
+        .hero {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            border-radius: 0 0 40px 40px;
+        }
+
+
+            .hero h1 {
+                font-size: 2.4rem;
+                margin-bottom: 16px;
+                letter-spacing: 2px;
+            }
+
+                .tagline {
+                    max-width: 560px;
+                    margin: 0 auto;
+                    font-size: 1.1rem;
+                    opacity: 0.92;
+                }
+
+                /* ===== Emoji Cards ===== */
+                .cards {
+                    display: flex;
+                    justify-content: center;
+                    gap: 20px;
+                    flex-wrap: wrap;
+                    padding: 48px 20px;
+                    max-width: 900px;
+                    margin: 0 auto;
+                }
+
+                .card {
+                    background: #fff;
+                    border-radius: 16px;
+                    padding: 32px 24px;
+                    width: 240px;
+                    max-width: 100%;
+                    text-align: center;
+                    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+                    transition: transform 0.2s, box-shadow 0.2s;
+                    overflow: hidden;
+                }
+
+                .card:hover {
+                    transform: translateY(-6px);
+                    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
+                }
+
+                .emoji {
+                    font-size: 3.2rem;
+                    display: block;
+                    margin-bottom: 12px;
+                }
+
+                .card h3 {
+                    font-size: 1.2rem;
+                    margin-bottom: 8px;
+                    color: #764ba2;
+                }
+
+                .card p {
+                    font-size: 0.95rem;
+                    color: #555;
+                }
+
+                /* ===== 3-Step Guide ===== */
+                .steps {
+                    max-width: 680px;
+                    margin: 0 auto;
+                    padding: 24px 20px 48px;
+                }
+
+                .steps h2 {
+                    text-align: center;
+                    font-size: 1.6rem;
+                    margin-bottom: 28px;
+                    color: #4a3f8a;
+                }
+
+                .step-list {
+                    list-style: none;
+                    counter-reset: step;
+                }
+
+                .step-list li {
+                    counter-increment: step;
+                    position: relative;
+                    padding: 20px 20px 20px 64px;
+                    margin-bottom: 16px;
+                    background: #fff;
+                    border-radius: 12px;
+                    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+                }
+
+                .step-list li::before {
+                    content: counter(step);
+                    position: absolute;
+                    left: 16px;
+                    top: 20px;
+                    width: 36px;
+                    height: 36px;
+                    background: linear-gradient(135deg, #667eea, #764ba2);
+                    color: #fff;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-weight: bold;
+                    font-size: 1rem;
+                }
+
+                    /* ===== Footer ===== */
+                    footer {
+                        text-align: center;
+                        padding: 24px 20px;
+                        font-size: 0.85rem;
+                        color: #999;
+                    }
+
+
+                    /* ===== Responsive ===== */
+                    @media (max-width: 600px) {
+                        .hero {
+                            padding: 32px 20px 24px;
+                            border-radius: 0 0 20px 20px;
+                        }
+
+                        .hero h1 {
+                            font-size: 1.2rem;
+                            letter-spacing: 0;
+                        }
+
+                        .tagline {
+                            font-size: 0.85rem;
+                            padding: 0 4px;
+                            max-width: 100%;
+                        }
+
+
+                            .cards {
+                                padding: 24px 12px;
+                                gap: 12px;
+                            }
+
+                            .card {
+                                width: calc(100% - 8px);
+                                padding: 18px 12px;
+                                margin: 0 auto;
+                            }
+
+                            .card h3 {
+                                font-size: 1rem;
+                            }
+
+                            .card p {
+                                font-size: 0.82rem;
+                            }
+
+                            .emoji {
+                                font-size: 2.4rem;
+                            }
+
+                            .steps {
+                                padding: 16px 12px 36px;
+                            }
+
+                            .steps h2 {
+                                font-size: 1.05rem;
+                            }
+
+                            .step-list li {
+                                padding: 12px 10px 12px 48px;
+                                font-size: 0.82rem;
+                            }
+
+                            .step-list li::before {
+                                left: 8px;
+                                top: 12px;
+                                width: 28px;
+                                height: 28px;
+                                font-size: 0.8rem;
+                            }
+
+                            footer {
+                                font-size: 0.75rem;
+                            }
+                        }
