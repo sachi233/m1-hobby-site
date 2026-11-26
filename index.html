@@ -1,65 +1,78 @@
-<!DOCTYPE html>
-<html lang="zh">
-
+<!doctype html>
+<html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>我的兴趣 ─ 日本动画</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>나의 애니메이션 취미 / 我的日本动漫爱好</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <!-- ───── Hero ───── -->
-    <header class="hero">
-        <h1>🎬 我的兴趣：日本动画</h1>
-        <p class="tagline">
-            日本动画拥有令人沉醉的画面与深刻的故事——每一部作品都是一场跨越文化的旅行。
-        </p>
-    </header>
-
-    <!-- ───── Emoji Cards ───── -->
-    <section class="cards">
-        <div class="card">
-            <span class="emoji">🌸</span>
-            <h3>唯美画风</h3>
-            <p>细腻的线条与色彩，让每一帧都如同一幅画。</p>
+  <header class="topbar" id="top">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#intro"><span aria-hidden="true" class="brand-mark">✦</span><span>애니메이션 노트 <span class="brand-cn" lang="zh-Hans">/ 动漫手记</span></span></a>
+      <nav aria-label="페이지 메뉴 / 页面导航">
+        <a href="#charms">매력 / <span lang="zh-Hans">魅力</span></a>
+        <a href="#watchlist">추천 / <span lang="zh-Hans">片单</span></a>
+        <a href="#start">입문 / <span lang="zh-Hans">入门</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="intro" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="title">나의 일본<br class="desktop-break"> 애니메이션 취미 <span lang="zh-Hans">我的日本动漫爱好</span></h1>
+          <p>한 편의 애니메이션에서 낯선 세계, 오래 기억하고 싶은 장면을 만납니다.<span lang="zh-Hans">看一部动漫，走进一个陌生的世界，也留下一幕想记住的画面。</span></p>
+          <a class="button" href="#watchlist">오늘 볼 작품 고르기 <span lang="zh-Hans">/ 挑一部今天看的作品</span></a>
         </div>
-        <div class="card">
-            <span class="emoji">⚔️</span>
-            <h3>热血冒险</h3>
-            <p>勇气、友情与成长，燃烧你的每一根神经。</p>
+        <div class="hero-art" aria-hidden="true">
+          <div class="scene">
+            <span class="moon"></span><span class="cloud cloud-left"></span><span class="cloud cloud-right"></span>
+            <span class="spark spark-a">✧</span><span class="spark spark-b">✦</span><span class="spark spark-c">✧</span>
+            <span class="mountains mountains-back"></span><span class="mountains mountains-front"></span><span class="water"></span>
+            <span class="torii"></span><span class="scene-glyph">🌸</span>
+          </div>
         </div>
-        <div class="card">
-            <span class="emoji">💡</span>
-            <h3>思想深度</h3>
-            <p>科幻、哲学、人性……动画不只是娱乐，更是思考。</p>
-        </div>
+      </div>
     </section>
 
-    <!-- ───── 3-Step Guide ───── -->
-    <section class="steps">
-        <h2>🚀 想开始这个爱好？只需三步</h2>
-        <ol class="step-list">
-            <li>
-                <strong>第一步：挑选一部经典</strong><br>
-                去 MyAnimeList 或 AniList 浏览评分最高的作品，找到感兴趣的类型。
-            </li>
-            <li>
-                <strong>第二步：免费观看第一集</strong><br>
-                使用 Crunchyroll 免费试用或 YouTube 官方频道，零成本开始你的第一集。
-            </li>
-            <li>
-                <strong>第三步：加入社区，持续探索</strong><br>
-                在 Reddit、贴吧或 Discord 和同好交流，发现更多隐藏佳作。
-            </li>
-        </ol>
+    <section class="wrap section" id="charms" aria-labelledby="charms-title">
+      <h2 id="charms-title">내가 좋아하는 이유 <span lang="zh-Hans">/ 我喜欢动漫的理由</span></h2>
+      <div class="grid">
+        <article class="charm rose"><span class="emoji" aria-hidden="true">🎨</span><h3>한 장면의 색 <span lang="zh-Hans">/ 一帧里的色彩</span></h3><p>하늘과 빛의 색만으로도 장면의 기분이 달라져요.<span lang="zh-Hans">光线和天空的颜色，就能改变一整幕的情绪。</span></p></article>
+        <article class="charm lilac"><span class="emoji" aria-hidden="true">🎧</span><h3>여운을 남기는 음악 <span lang="zh-Hans">/ 留有余韵的音乐</span></h3><p>좋아하는 곡을 다시 들으면 그 장면이 금세 떠올라요.<span lang="zh-Hans">重听喜欢的配乐，脑海里就会浮现当时的画面。</span></p></article>
+        <article class="charm peach"><span class="emoji" aria-hidden="true">🌱</span><h3>인물의 성장 <span lang="zh-Hans">/ 角色的成长</span></h3><p>망설이던 인물이 한 걸음 나아가는 순간을 응원하게 돼요.<span lang="zh-Hans">看到犹豫的角色终于迈出一步，我也会替他们高兴。</span></p></article>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 — 用 ❤️ 制作</p>
-    </footer>
+    <section class="watchlist" id="watchlist" aria-labelledby="watch-title">
+      <div class="wrap section">
+        <h2 id="watch-title">기분 따라 고르는 추천작 <span lang="zh-Hans">/ 按心情挑一部</span></h2>
+        <div class="grid">
+          <article class="pick"><p class="mood"><span aria-hidden="true">🚃</span> 낯선 세계로 떠나고 싶을 때 <span lang="zh-Hans">想去异世界看看</span></p><h3>센과 치히로의 행방불명 <span lang="zh-Hans">《千与千寻》</span></h3><p>치히로가 낯선 곳에서 조금씩 용기를 내는 모습을 따라가 보세요.<span lang="zh-Hans">跟着千寻走进陌生世界，看她一点点鼓起勇气。</span></p></article>
+          <article class="pick"><p class="mood"><span aria-hidden="true">🏐</span> 힘을 내고 싶을 때 <span lang="zh-Hans">想打起精神</span></p><h3>하이큐!! <span lang="zh-Hans">《排球少年！！》</span></h3><p>연습이 쌓여 팀워크로 이어지는 순간을 보는 재미가 있어요.<span lang="zh-Hans">看队员们把一次次练习变成赛场上的默契。</span></p></article>
+          <article class="pick"><p class="mood"><span aria-hidden="true">☔</span> 마음을 쉬게 하고 싶을 때 <span lang="zh-Hans">想让心情放松一下</span></p><h3>이웃집 토토로 <span lang="zh-Hans">《龙猫》</span></h3><p>빗소리와 숲의 풍경을 천천히 즐기기 좋은 작품이에요.<span lang="zh-Hans">适合慢慢看，听雨声，也看看林间的风景。</span></p></article>
+        </div>
+      </div>
+    </section>
 
+    <section class="wrap section starter" id="start" aria-labelledby="start-title">
+      <h2 id="start-title">이 취미를 시작하려면? <span lang="zh-Hans">/ 如何开始这个爱好？</span></h2>
+      <ol class="steps grid">
+        <li><h3>오늘의 기분으로 고르기 <span lang="zh-Hans">/ 按今天的心情选片</span></h3><p>위 추천작에서 지금 끌리는 분위기를 골라 보세요.<span lang="zh-Hans">从上面的片单里挑一种此刻喜欢的氛围。</span></p></li>
+        <li><h3>첫 화 또는 한 편 보기 <span lang="zh-Hans">/ 看第一集或一部电影</span></h3><p>편한 자막을 켜고 한 번에 한 작품만 가볍게 즐겨 보세요.<span lang="zh-Hans">打开读起来舒服的字幕，先轻松看完一集或一部。</span></p></li>
+        <li><h3>한 줄 남기기 <span lang="zh-Hans">/ 写下一句感想</span></h3><p>가장 기억에 남은 장면과 그 이유를 짧게 적어 보세요.<span lang="zh-Hans">记下印象最深的一幕，再写一句为什么。</span></p></li>
+      </ol>
+      <details class="notes">
+        <summary>감상 노트 질문 / <span lang="zh-Hans">观影记录提示</span></summary>
+        <ul>
+          <li>어떤 장면을 다시 보고 싶나요? / <span lang="zh-Hans">哪一幕想再看一遍？</span></li>
+          <li>어떤 소리나 음악이 기억에 남았나요? / <span lang="zh-Hans">哪段声音或配乐让你印象最深？</span></li>
+          <li>이 작품을 누구에게 추천하고 싶나요? / <span lang="zh-Hans">想把这部作品推荐给谁？</span></li>
+        </ul>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap footer"><p>애니메이션 노트 / <span lang="zh-Hans">动漫手记</span></p><a href="#top">처음으로 / <span lang="zh-Hans">回到顶部</span></a></footer>
 </body>
-
 </html>
